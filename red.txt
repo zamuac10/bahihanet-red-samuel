@@ -1,5 +1,6 @@
 RED DE BAHÍANET
 
 Red interna: 192.168.50.0/24
-DNS: 192.168.50.53
+DNS principal: 192.168.50.53
+DNS secundario: 192.168.50.20
 Puerta de enlace: 192.168.50.1
